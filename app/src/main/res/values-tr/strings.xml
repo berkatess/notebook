@@ -1,0 +1,140 @@
+<resources>
+
+    <string name="app_name">Not Defteri</string>
+
+    <!-- Ayarlar -->
+    <string name="settings_title">Ayarlar</string>
+
+    <string name="settings_section_account">Hesap</string>
+    <string name="settings_account_guest_desc">Başlamak için bir hesap gerekmiyor. Google ile giriş yaparak verilerinizi yedekleyebilir ve farklı cihazlardan erişebilirsiniz.</string>
+    <string name="settings_google_sign_in">Google ile giriş</string>
+    <string name="settings_google_account_fallback">Google hesabı</string>
+    <string name="settings_sign_out">Çıkış</string>
+    <string name="settings_delete_account">Hesabı sil</string>
+    <string name="settings_delete_account_hint">Hesabınızdan çıkış yapabilir veya hesabınızı kalıcı olarak silebilirsiniz.</string>
+
+    <string name="settings_section_appearance">Görünüm</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+
+
+    <string name="settings_section_privacy_legal">Gizlilik &amp; Yasal</string>
+    <string name="settings_privacy_policy">Gizlilik Politikası</string>
+    <string name="settings_terms">Kullanım Şartları</string>
+    <string name="settings_open_in_browser">Tarayıcıda aç</string>
+
+    <string name="settings_section_app">Uygulama</string>
+    <string name="settings_version">Sürüm</string>
+    <string name="settings_feedback">Geri bildirim gönder</string>
+    <string name="settings_rate_app">Uygulamayı değerlendir</string>
+    <string name="settings_play_store">Play Store</string>
+
+    <!-- Genel -->
+    <string name="common_delete">Sil</string>
+    <string name="common_cancel">Vazgeç</string>
+
+    <string name="settings_delete_account_dialog_message">Hesabınız, tüm senkronize notlarınız ve kategorileriniz kalıcı olarak silinecek.Bu işlem geri alınamaz.\n\nGüvenliğiniz için işlem sırasında mevcut hesabınızla tekrar giriş yapmanız istenebilir.\n\nİsterseniz uygulamayı hesap oluşturmadan kullanmaya devam edebilirsiniz.</string>
+
+    <string name="common_back">Geri</string>
+    <string name="common_save">Kaydet</string>
+    <string name="common_search">Ara</string>
+    <string name="common_settings">Ayarlar</string>
+    <string name="common_close_search">Aramayı kapat</string>
+    <string name="common_clear_search">Aramayı temizle</string>
+
+    <!-- Notlar -->
+    <string name="notes_title">Notlar</string>
+    <string name="notes_search_placeholder">Notlarda ara…</string>
+    <string name="notes_empty">Henüz not yok</string>
+    <string name="notes_add">Not ekle</string>
+
+    <!-- Kategoriler -->
+    <string name="categories_title">Kategoriler</string>
+    <string name="category_name_label">Kategori adı</string>
+    <string name="categories_add">Kategori ekle</string>
+    <string name="category_none">Kategori yok</string>
+    <string name="common_saving">Kaydediliyor…</string>
+    <string name="common_update">Güncelle</string>
+
+    <!-- Not Detayı -->
+    <string name="note_detail_title_placeholder">Başlık</string>
+    <string name="note_detail_content_placeholder">Yazmaya başlayın…</string>
+    <string name="note_detail_category_label">Kategori</string>
+    <string name="note_detail_select_category_cd">Kategori seçin</string>
+    <string name="note_detail_today">Bugün</string>
+    <string name="note_detail_yesterday">Dün</string>
+
+    <string name="common_close">Kapat</string>
+
+    <string name="categories_create_new">Yeni kategori oluştur</string>
+    <string name="categories_edit">Kategoriyi düzenle</string>
+    <string name="categories_name_label">Kategori adı</string>
+    <string name="common_color">Renk</string>
+
+    <string name="common_create">Oluştur</string>
+
+    <string name="categories_existing">Mevcut kategoriler</string>
+    <string name="categories_empty">Henüz kategori yok</string>
+
+    <!-- Not hataları -->
+    <string name="note_error_empty_id">Not kimliği eksik</string>
+    <string name="note_error_empty_title_and_content">Lütfen bir başlık veya içerik ekleyin</string>
+    <string name="note_error_not_found">Not bulunamadı</string>
+    <string name="note_error_not_found_with_id">Not bulunamadı: %1$s</string>
+    <string name="note_error_load_local_failed">Notlar yüklenemedi. Lütfen tekrar deneyin.</string>
+    <string name="note_error_load_remote_failed">Notlar buluttan yüklenemedi. Bağlantınızı kontrol ederek tekrar deneyin.</string>
+    <string name="note_error_load_fallback_failed">Notlar yüklenemedi. Lütfen daha sonra tekrar deneyin.</string>
+    <string name="note_error_no_internet">İnternet bağlantısı yok</string>
+    <string name="note_error_sync_failed">Notlar senkronize edilemedi. Bağlantınızı kontrol ederek tekrar deneyin.</string>
+    <string name="note_error_save_local_failed">Not kaydedilemedi. Lütfen tekrar deneyin.</string>
+    <string name="note_error_update_failed">Not güncellenemedi. Lütfen tekrar deneyin.</string>
+    <string name="note_error_delete_failed">Not silinemedi. Lütfen tekrar deneyin.</string>
+    <string name="note_error_refresh_failed">Notlar yenilenemedi. Lütfen tekrar deneyin.</string>
+    <string name="note_error_sign_in_required_remote_fetch">Buluttaki notlarınıza erişmek için lütfen giriş yapın</string>
+
+    <!-- Kategori hataları -->
+    <string name="category_error_refresh_failed">Kategoriler yenilenemedi. Lütfen tekrar deneyin.</string>
+    <string name="category_error_not_found_local">Bu kategori cihazınızda bulunamadı.</string>
+    <string name="category_error_not_found">Kategori bulunamadı.</string>
+    <string name="category_error_load_failed_single">Kategori yüklenemedi. Lütfen tekrar deneyin.</string>
+    <string name="category_error_load_failed">Kategoriler yüklenemedi. Lütfen tekrar deneyin.</string>
+    <string name="category_error_create_failed">Kategori oluşturulamadı. Lütfen tekrar deneyin.</string>
+    <string name="category_error_update_failed">Kategori güncellenemedi. Lütfen tekrar deneyin.</string>
+    <string name="category_error_delete_failed">Kategori silinemedi. Lütfen tekrar deneyin.</string>
+    <string name="category_error_load_local_failed">Kategoriler cihazınızdan yüklenemedi.</string>
+    <string name="category_error_observe_remote_failed">Kategoriler buluttan senkronize edilemedi.</string>
+    <string name="category_error_sign_in_required_remote_fetch">Buluttaki kategorilerinize erişmek için lütfen giriş yapın.</string>
+    <string name="category_error_load_remote_failed">Kategoriler buluttan yüklenemedi.</string>
+    <string name="category_error_load_fallback_failed">Kategoriler yüklenemedi. Lütfen daha sonra tekrar deneyin.</string>
+    <string name="category_error_sync_failed">Kategoriler senkronize edilemedi. Bağlantınızı kontrol ederek tekrar deneyin.</string>
+
+    <!-- UI fallback (geçiş süreci) -->
+    <string name="note_error_load_failed_fallback">Notlar yüklenemedi</string>
+    <string name="note_error_save_failed_fallback">Not kaydedilemedi</string>
+    <string name="category_error_load_failed_fallback">Kategoriler yüklenemedi</string>
+
+    <!-- Genel hatalar -->
+    <string name="common_error_unknown">Bir şeyler ters gitti. Lütfen tekrar deneyin.</string>
+    <string name="common_error_no_internet">İnternet bağlantısı yok. Ağ bağlantınızı kontrol ederek tekrar deneyin.</string>
+    <string name="common_error_sign_in_required">Devam etmek için lütfen giriş yapın</string>
+
+    <!-- Auth -->
+    <string name="auth_error_empty_google_id_token">Google doğrulaması başarısız oldu. Lütfen tekrar deneyin.</string>
+    <string name="auth_error_google_sign_in_failed">Google ile giriş yapılamadı. Lütfen tekrar deneyin.</string>
+    <string name="auth_error_sign_out_failed">Çıkış yapılamadı. Lütfen tekrar deneyin.</string>
+    <string name="auth_error_delete_account_failed">Hesap silinemedi. Lütfen tekrar deneyin.</string>
+    <string name="auth_error_missing_web_client_id">Google giriş yapılandırması ayarlanmamış. Lütfen destek ile iletişime geçin.</string>
+    <string name="auth_error_google_id_token_fetch_failed">Google hesabınız doğrulanamadı. Lütfen tekrar deneyin.</string>
+    <string name="auth_error_google_id_token_empty">Google hesabınız doğrulanamadı. Lütfen tekrar deneyin.</string>
+    <string name="auth_error_reauthentication_failed">Güvenliğiniz için hesabınızı silmeden önce lütfen tekrar giriş yapın.</string>
+
+    <!-- Diyaloglar -->
+    <string name="settings_sign_out_dialog_message">Google hesabınızdan çıkış yapmak istediğinize emin misiniz?</string>
+    <string name="delete_category_title">Kategoriyi sil</string>
+    <string name="delete_category_message">Bu kategoriyi silmek istediğinize emin misiniz?</string>
+    <string name="delete_note_title">Notu sil</string>
+    <string name="delete_note_message">Bu notu silmek istediğinize emin misiniz? Bu işlem geri alınamaz.</string>
+
+</resources>

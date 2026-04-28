@@ -1,0 +1,64 @@
+# Gradle / Android build
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+*.class
+output-metadata.json
+
+# Local machine config
+local.properties
+*.local
+
+# Signing / keystore files
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+release-keystore.jks
+
+# Firebase / Google config
+google-services.json
+app/google-services.json
+
+# Secrets / environment files
+.env
+.env.*
+secret.properties
+secrets.properties
+apikey.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Coverage / reports
+coverage/
+reports/

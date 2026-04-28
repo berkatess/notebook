@@ -1,0 +1,138 @@
+<resources>
+
+    <string name="app_name">Notebook</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+
+    <string name="settings_section_account">Account</string>
+    <string name="settings_account_guest_desc">You don’t need an account to get started. Sign in with Google to back up your data and access it across devices.</string>
+    <string name="settings_google_sign_in">Sign in with Google</string>
+    <string name="settings_google_account_fallback">Google account</string>
+    <string name="settings_sign_out">Sign out</string>
+    <string name="settings_delete_account">Delete account</string>
+    <string name="settings_delete_account_hint">You can sign out or permanently delete your account. If you delete your account, all your synced data will be permanently removed and cannot be recovered.</string>
+
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <string name="settings_section_privacy_legal">Privacy &amp; Legal</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_terms">Terms of Use</string>
+    <string name="settings_open_in_browser">Open in browser</string>
+
+    <string name="settings_section_app">App</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_feedback">Send feedback</string>
+    <string name="settings_rate_app">Rate the app</string>
+    <string name="settings_play_store">Play Store</string>
+
+    <!-- Common -->
+    <string name="common_delete">Delete</string>
+    <string name="common_cancel">Cancel</string>
+
+    <string name="settings_delete_account_dialog_message">Your account, along with all synced notes and categories, will be permanently deleted.This action cannot be undone.\n\nFor your security, you may be asked to sign in again with your current account during this process.\n\nYou can continue using the app without creating an account.</string>
+    <string name="common_back">Back</string>
+    <string name="common_save">Save</string>
+    <string name="common_search">Search</string>
+    <string name="common_settings">Settings</string>
+    <string name="common_close_search">Close search</string>
+    <string name="common_clear_search">Clear search</string>
+
+    <!-- Notes -->
+    <string name="notes_title">Notes</string>
+    <string name="notes_search_placeholder">Search notes…</string>
+    <string name="notes_empty">No notes yet</string>
+    <string name="notes_add">Add note</string>
+
+    <!-- Categories -->
+    <string name="categories_title">Categories</string>
+    <string name="category_name_label">Category name</string>
+    <string name="categories_add">Add category</string>
+    <string name="category_none">No category</string>
+    <string name="common_saving">Saving…</string>
+    <string name="common_update">Update</string>
+
+    <!-- Note Detail -->
+    <string name="note_detail_title_placeholder">Title</string>
+    <string name="note_detail_content_placeholder">Start typing…</string>
+    <string name="note_detail_category_label">Category</string>
+    <string name="note_detail_select_category_cd">Select category</string>
+    <string name="note_detail_today">Today</string>
+    <string name="note_detail_yesterday">Yesterday</string>
+
+    <string name="common_close">Close</string>
+
+    <string name="categories_create_new">Create new category</string>
+    <string name="categories_edit">Edit category</string>
+    <string name="categories_name_label">Category name</string>
+    <string name="common_color">Color</string>
+
+    <string name="common_create">Create</string>
+
+    <string name="categories_existing">Existing categories</string>
+    <string name="categories_empty">No categories yet</string>
+
+    <!-- Note errors -->
+    <string name="note_error_empty_id">Note ID is missing</string>
+    <string name="note_error_empty_title_and_content">Please add a title or content</string>
+    <string name="note_error_not_found">Note not found</string>
+    <string name="note_error_not_found_with_id">Note not found: %1$s</string>
+    <string name="note_error_load_local_failed">Failed to load notes. Please try again.</string>
+    <string name="note_error_load_remote_failed">Failed to load notes from the cloud. Please check your connection and try again.</string>
+    <string name="note_error_load_fallback_failed">Failed to load notes. Please try again later.</string>
+    <string name="note_error_no_internet">No internet connection</string>
+    <string name="note_error_sync_failed">Failed to sync notes. Please check your connection and try again.</string>
+    <string name="note_error_save_local_failed">Failed to save note. Please try again.</string>
+    <string name="note_error_update_failed">Failed to update note. Please try again.</string>
+    <string name="note_error_delete_failed">Failed to delete note. Please try again.</string>
+    <string name="note_error_refresh_failed">Failed to refresh notes. Please try again.</string>
+    <string name="note_error_sign_in_required_remote_fetch">Please sign in to access your cloud notes</string>
+
+    <!-- Category errors -->
+    <string name="category_error_refresh_failed">Failed to refresh categories. Please try again.</string>
+    <string name="category_error_not_found_local">This category was not found on your device.</string>
+    <string name="category_error_not_found">Category not found</string>
+    <string name="category_error_load_failed_single">Failed to load category. Please try again.</string>
+    <string name="category_error_load_failed">Failed to load categories. Please try again.</string>
+    <string name="category_error_create_failed">Failed to create category. Please try again.</string>
+    <string name="category_error_update_failed">Failed to update category. Please try again.</string>
+    <string name="category_error_delete_failed">Failed to delete category. Please try again.</string>
+    <string name="category_error_load_local_failed">Failed to load categories from your device.</string>
+    <string name="category_error_observe_remote_failed">Failed to sync categories from the cloud.</string>
+    <string name="category_error_sign_in_required_remote_fetch">Please sign in to access your cloud categories.</string>
+    <string name="category_error_load_remote_failed">Failed to load categories from the cloud.</string>
+    <string name="category_error_load_fallback_failed">Failed to load categories. Please try again later.</string>
+    <string name="category_error_sync_failed">Failed to sync categories. Please check your connection and try again.</string>
+
+    <!-- UI fallbacks (during migration) -->
+    <string name="note_error_load_failed_fallback">Failed to load notes</string>
+    <string name="note_error_save_failed_fallback">Failed to save note</string>
+    <string name="category_error_load_failed_fallback">Failed to load categories</string>
+
+    <!-- Common errors -->
+    <string name="common_error_unknown">Something went wrong. Please try again.</string>
+    <string name="common_error_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="common_error_sign_in_required">Please sign in to continue</string>
+
+    <!-- Auth -->
+    <string name="auth_error_empty_google_id_token">Google authentication failed. Please try again.</string>
+    <string name="auth_error_google_sign_in_failed">Failed to sign in with Google. Please try again.</string>
+    <string name="auth_error_sign_out_failed">Failed to sign out. Please try again.</string>
+    <string name="auth_error_delete_account_failed">Failed to delete account. Please try again.</string>
+    <string name="auth_error_missing_web_client_id">Google sign-in is not configured. Please contact support.</string>
+    <string name="auth_error_google_id_token_fetch_failed">Failed to verify your Google account. Please try again.</string>
+    <string name="auth_error_google_id_token_empty">Failed to verify your Google account. Please try again.</string>
+    <string name="auth_error_reauthentication_failed">For your security, please sign in again before deleting your account.</string>
+
+    <!-- Dialogs -->
+    <string name="settings_sign_out_dialog_message">Are you sure you want to sign out of your Google account?</string>
+    <string name="delete_category_title">Delete category</string>
+    <string name="delete_category_message">Are you sure you want to delete this category?</string>
+    <string name="delete_note_title">Delete note</string>
+    <string name="delete_note_message">Are you sure you want to delete this note? This action cannot be undone.</string>
+
+</resources>
